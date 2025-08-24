@@ -1,0 +1,94 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+}
+.banner
+{
+    color: white;
+    background-color: #0033cc;
+}
+body
+{
+    background-color: lightgray;
+}
+header
+{
+    grid-area: hd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#categorias
+{
+    grid-area: ct;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+#categorias p
+{
+    padding: 4px;
+}
+#productos
+{
+    grid-area: pr;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 15px;
+    
+}
+.card
+{
+    background-color: white;
+    height: 380px;
+    width: 100%;
+    place-self: center;
+    display: flex;
+    flex-direction: column;
+}
+.card img
+{
+    width: 100%;
+    height: 60%;
+    object-fit:cover ;
+}
+.card div
+{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.card button
+{
+    flex: 1;
+    border:none;
+    color:white;
+    background-color: #0033cc;
+}
+.card button:hover
+{
+    background-color: #1a53ff;
+}
+footer
+{
+    grid-area: ft;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#cont
+{
+  /*height: 100vh;*/
+  display: grid;
+  grid-template-columns: 1fr 7fr ;
+  grid-template-rows: 1fr 8fr 1fr;
+  grid-template-areas: 'hd hd'
+                       'ct pr'
+                       'ft ft';
+
+}
